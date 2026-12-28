@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syinergydev.github.io/CV-Prawara-Merdeka-Grafika/sitemap.xml
